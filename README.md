@@ -1,6 +1,6 @@
 # pickle-uuid
 
-RFC 9562 UUIDs for [PickleScript](https://picklescript.dpdns.org): version 4
+RFC 9562 UUIDs for [PickleScript](https://picklescript.xyz): version 4
 (random), version 7 (time-ordered), parsing, formatting, and byte-order
 comparison. No dependencies beyond the standard library.
 
